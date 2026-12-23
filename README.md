@@ -4,8 +4,6 @@
 
 A modern, responsive single-product e-commerce website for YooVee® Premium Fingerless Gloves, featuring a Node.js backend for Stripe payment processing.
 
-**Live Site:** [https://yoovee.com.au](https://yoovee.com.au)
-
 ## Overview
 
 This project is a sophisticated, modern e-commerce website for YooVee® fingerless gloves that combines elegant aesthetics with robust functionality. The single-product store focuses on showcasing premium fingerless gloves while guiding visitors through a seamless shopping experience, including secure online payments via Stripe.
